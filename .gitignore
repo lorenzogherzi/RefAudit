@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+tests/_rendered/
+example/fake_manuscript_review.docx
+example/audit_report.*
+example/*corrected.docx
